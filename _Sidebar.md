@@ -1,5 +1,7 @@
 ### Home
 ### dCloud vs go-btfs
+### BTFS Community FAQ
+### BTFS Setup guideline
 ### Getting Started
 ### dCloud Scope and Purpose
 ### dCloud Mission & Vision
