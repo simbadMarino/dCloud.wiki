@@ -1,6 +1,6 @@
 ### Home
 ### dCloud vs go-btfs
-### BTFS Community FAQ
+### [BTFS Community Q&A](https://github.com/simbadMarino/dCloud/wiki/BTFS-Q&A)
 ### BTFS Setup guideline
 ### Getting Started
 ### dCloud Scope and Purpose
