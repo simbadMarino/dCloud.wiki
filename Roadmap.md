@@ -9,7 +9,7 @@
 * Async Storage for fileList JSON --> In progress
 * File Storage upload Status per file --> In progress
 * Beta Test begins (Google Play)
-* Funding campaign starts with support from Tech-Memories sales and potentially income from BTTC valitor node.
+* Funding campaign starts with support from Tech-Memories NFT sales and potentially income from BTTC valitor node.
 * Implement dev fees to support community development. 
 * React Native UI major developments starts either with independent developers and/or private entities. (Non paid devs will share the dev fees from transaction in the app)
 
