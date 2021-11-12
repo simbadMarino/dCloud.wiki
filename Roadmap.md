@@ -8,7 +8,7 @@
 ## 2021 Q4
 * Async Storage for fileList JSON --> In progress
 * File Storage upload Status per file --> In progress
-* Beta Test begins
+* Beta Test begins (Google Play)
 * Start funding acquisition with Gov funds --> In progress
 * Implement dev fees to support community development. 
 * React Native UI major developments starts either with independent developers and/or private entities. (Non paid devs will share the dev fees from transaction in the app)
